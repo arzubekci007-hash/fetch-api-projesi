@@ -1,0 +1,26 @@
+body {
+    background-color: lightgrey;
+    text-align: center;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+.container {
+    background-color: white;
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid black; 
+}
+
+.card {
+    border: 1px dashed blue;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: yellow;
+    color: black;
+    padding: 5px 10px;
+    cursor: pointer;
+}
